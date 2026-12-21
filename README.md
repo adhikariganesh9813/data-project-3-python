@@ -58,6 +58,6 @@ python3 -m pip install pandas numpy seaborn scikit-learn openpyxl jupyter
 - Imputed datasets (exported as `output.xlsx`)
 
 ## Project structure
-- `C_Advanced_Missing_Values_Part_I.ipynb` — advanced missing-data techniques, SimpleImputer
-- `C_Advanced_Missing_Values_Part_II.ipynb` — encoding + KNN imputation
-- `D Example 3 - Advanced Missing Data.xlsx` — dataset
+- `C_Advanced_Missing_Values_Part_I.ipynb`: advanced missing-data techniques, SimpleImputer
+- `C_Advanced_Missing_Values_Part_II.ipynb`: encoding + KNN imputation
+- `D Example 3 - Advanced Missing Data.xlsx`: dataset
